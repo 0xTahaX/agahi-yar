@@ -14,4 +14,4 @@ npm run dev
 
 بررسی‌ها: `npm run typecheck`، `npm test`، `npm run build`
 
-جزئیات: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
+وضعیت و مراحل: [ROADMAP.md](ROADMAP.md) — معماری: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
